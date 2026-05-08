@@ -2,7 +2,7 @@ package main
 
 import "fmt"
 
-func rotate_matrix_clockwise(matrix [][]int) [][]int {
+func rotateMatrixClockwise(matrix [][]int) [][]int {
 	n, m := len(matrix), len(matrix[0])
 	
 	rotated := make([][]int, m)
@@ -27,7 +27,7 @@ func main() {
 		{7, 8, 9},
 	}
 	
-	fmt.Println(rotate_matrix_clockwise(matrix1))
+	fmt.Println(rotateMatrixClockwise(matrix1))
 
 	matrix2 := [][]int{
 		{1, 2, 3, 4},
@@ -35,6 +35,6 @@ func main() {
 		{9, 10, 11, 12},
 	}
 	
-	fmt.Println(rotate_matrix_clockwise(matrix2))
+	fmt.Println(rotateMatrixClockwise(matrix2))
 	
 }

@@ -4,7 +4,7 @@ import (
 	"fmt"
 )
 
-func find_missing_number(arr []int) []int {
+func findMissingNumber(arr []int) []int {
 	if len(arr) == 0 {
 		return []int{}
 	}
@@ -32,7 +32,7 @@ func find_missing_number(arr []int) []int {
 }
 
 func main() {
-	fmt.Println(find_missing_number([]int{1, 2, 4, 5, 6, 8, 9, 10}))
-	fmt.Println(find_missing_number([]int{10, 8, 6, 5, 4, 2, 1, 9})) 
-	fmt.Println(find_missing_number([]int{1, 2, 3, 4, 5}))
+	fmt.Println(findMissingNumber([]int{1, 2, 4, 5, 6, 8, 9, 10}))
+	fmt.Println(findMissingNumber([]int{10, 8, 6, 5, 4, 2, 1, 9})) 
+	fmt.Println(findMissingNumber([]int{1, 2, 3, 4, 5}))
 }

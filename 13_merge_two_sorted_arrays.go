@@ -4,7 +4,7 @@ import (
 	"fmt"
 )
 
-func merge_sorted_arrays(arr1 []int, arr2 []int) []int {
+func mergeSortedArrays(arr1 []int, arr2 []int) []int {
 	merged := make([]int, len(arr1)+len(arr2))
 	i, j, k := 0, 0, 0
 	for i < len(arr1) && j < len(arr2) {
@@ -31,6 +31,6 @@ func merge_sorted_arrays(arr1 []int, arr2 []int) []int {
 }
 
 func main() {
-	fmt.Println(merge_sorted_arrays([]int{1, 2, 4, 5}, []int{1, 3, 4, 6}))
-	fmt.Println(merge_sorted_arrays([]int{1, 3, 5}, []int{2, 4, 6}))
+	fmt.Println(mergeSortedArrays([]int{1, 2, 4, 5}, []int{1, 3, 4, 6}))
+	fmt.Println(mergeSortedArrays([]int{1, 3, 5}, []int{2, 4, 6}))
 }

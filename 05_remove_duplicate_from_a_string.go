@@ -2,7 +2,7 @@ package main
 
 import "fmt"
 
-func remove_duplicate(str string) string {
+func removeDuplicate(str string) string {
 	m := make(map[string]int)
 	res := ""
 	
@@ -17,7 +17,7 @@ func remove_duplicate(str string) string {
 }
 
 func main() {
-	fmt.Println(remove_duplicate("hello"))
-	fmt.Println(remove_duplicate("programming"))
-	fmt.Println(remove_duplicate("racecar"))
+	fmt.Println(removeDuplicate("hello"))
+	fmt.Println(removeDuplicate("programming"))
+	fmt.Println(removeDuplicate("racecar"))
 }

@@ -5,19 +5,19 @@ import (
 	"strings"
 )
 
-func reverse_word(str string) string {
+func reverseWord(str string) string {
 	words := strings.Split(str, " ")
-	reversed_words := []string{}
+	reversedWords := []string{}
 
 	for i := len(words) - 1; i >= 0; i-- {
-		reversed_words = append(reversed_words, words[i])
+		reversedWords = append(reversedWords, words[i])
 	}
 
-	return strings.Join(reversed_words, " ")
+	return strings.Join(reversedWords, " ")
 }
 
 func main() {
-	fmt.Println(reverse_word("Hello World!"))
-	fmt.Println(reverse_word("The quick brown fox jumps over the lazy dog."))
-	fmt.Println(reverse_word("You got mugged, bruh!"))
+	fmt.Println(reverseWord("Hello World!"))
+	fmt.Println(reverseWord("The quick brown fox jumps over the lazy dog."))
+	fmt.Println(reverseWord("You got mugged, bruh!"))
 }
